@@ -185,6 +185,36 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:linear-gradient(t
 .src-note{font-size:.88rem;color:rgba(245,240,232,.5);margin-bottom:1rem;font-style:italic}
 .src .plain-list{font-size:.85rem;color:rgba(245,240,232,.6)}
 @media(max-width:680px){.card-head{grid-template-columns:1fr;gap:1.4rem}.card-photo{max-width:260px;margin:0 auto}.nav-links{display:none}nav{padding:1rem 1.2rem}.hero-date-pill{white-space:normal;text-align:center;letter-spacing:.1em}}
+
+/* keep the glow/blurred hero from widening the page, which makes phones zoom the whole page out */
+html{overflow-x:hidden}
+.hero{overflow:hidden}
+/* ─── Readability bump (mobile-first reading) ─────────────── */
+.before-inner p,.interp p,.pre-text p,.tog p,.nxt p{font-size:1.2rem;line-height:1.8;color:rgba(245,240,232,.93)}
+.card-notes p,.plant-lore p{font-size:1.1rem;line-height:1.75;color:rgba(245,240,232,.88)}
+.pos-sub{font-size:1.2rem}
+.verse p{font-size:1.15rem}
+.spread-table{font-size:1.1rem}
+.spread-table th{font-size:.68rem}
+.plain-list{font-size:1.1rem}
+.src .plain-list,.src-note{font-size:1rem}
+.src .plain-list{color:rgba(245,240,232,.74)}
+.section-tag,.note-label,.plant-label,.rws-match,.verse cite,.layer-info p,.before-label{font-size:.7rem}
+.card-meta h3{font-size:2rem}
+.layer-info h2{font-size:1.25rem}
+@media(max-width:680px){
+.before-inner p,.interp p,.pre-text p,.tog p,.nxt p{font-size:1.3rem;line-height:1.75}
+.card-notes p,.plant-lore p{font-size:1.15rem}
+.pos-sub{font-size:1.25rem}
+.verse p{font-size:1.2rem}
+.spread-table{font-size:1.05rem}
+.spread-table th,.spread-table td{padding:.6rem .5rem}
+.spread-table th:nth-child(4),.spread-table td:nth-child(4){display:none}
+.plain-list{font-size:1.15rem}
+.before-card,.reading-main,.deck-opener{padding-left:1.1rem;padding-right:1.1rem}
+.before-inner{padding:2rem 1.3rem}
+.plant-lore,.card-notes{padding:1.1rem 1.2rem}
+}
 </style>
 </head>
 <body>
